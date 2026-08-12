@@ -1,0 +1,1262 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Space Grotesk", sans-serif;
+
+  --green: #083d29;
+  --dark-green: #052719;
+  --pink: #e92559;
+  --yellow: #f5d84a;
+  --cream: #f8edcf;
+  --paper: #fff7dc;
+  --muted: #66705f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(233, 37, 89, 0.12),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      rgba(245, 216, 74, 0.08),
+      transparent 25%
+    ),
+    var(--dark-green);
+
+  color: var(--green);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==================================
+   APP
+================================== */
+
+.app {
+  min-height: 100vh;
+  padding: 0 24px;
+}
+
+/* ==================================
+   SITE HEADER
+================================== */
+
+.site-header {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: auto;
+  padding: 22px 0;
+
+  display: flex;
+  align-items: center;
+
+  border-bottom: 1px solid rgba(255, 247, 220, 0.15);
+
+  color: var(--cream);
+}
+
+.site-logo {
+  width: 50px;
+  height: 50px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--pink);
+  color: var(--yellow);
+
+  border: 3px solid var(--yellow);
+  border-radius: 10px;
+
+  font-weight: 900;
+  font-size: 19px;
+
+  transform: rotate(-3deg);
+}
+
+.site-brand {
+  margin-left: 13px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.site-brand span {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.08em;
+}
+
+.site-brand strong {
+  color: var(--yellow);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+
+.header-hashtag {
+  margin-left: auto;
+
+  color: var(--yellow);
+
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+}
+
+/* ==================================
+   INTRO
+================================== */
+
+.intro {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: auto;
+  padding: 85px 0 65px;
+
+  color: var(--cream);
+}
+
+.intro-tag {
+  display: inline-block;
+
+  padding: 8px 13px;
+
+  background: var(--pink);
+  color: white;
+
+  border: 2px solid var(--yellow);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.intro h1 {
+  margin: 25px 0 15px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(70px, 10vw, 125px);
+  line-height: 0.82;
+
+  letter-spacing: 0.01em;
+}
+
+.intro h1 span {
+  color: var(--pink);
+}
+
+.intro p {
+  max-width: 650px;
+
+  color: #d4d5c0;
+
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ==================================
+   FORM WORKSPACE
+================================== */
+
+.builder-workspace {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 25px;
+}
+
+/* ==================================
+   INPUT PANEL
+================================== */
+
+.input-panel {
+  position: relative;
+
+  padding: 32px;
+
+  background: var(--cream);
+
+  border: 4px solid var(--green);
+
+  box-shadow:
+    7px 7px 0 var(--pink);
+
+  overflow: hidden;
+}
+
+.section-number {
+  position: absolute;
+
+  top: 25px;
+  right: 25px;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.input-panel h2 {
+  margin: 0 0 25px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 35px;
+  letter-spacing: 0.03em;
+}
+
+/* ==================================
+   UPLOAD
+================================== */
+
+.upload-area {
+  height: 440px;
+
+  display: block;
+
+  border: 3px dashed var(--green);
+
+  background: #f2e3bd;
+
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+.upload-placeholder {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.upload-circle {
+  width: 72px;
+  height: 72px;
+
+  display: grid;
+  place-items: center;
+
+  border: 4px solid var(--green);
+  border-radius: 50%;
+
+  color: var(--pink);
+
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.upload-placeholder strong {
+  margin-top: 18px;
+
+  font-size: 17px;
+  letter-spacing: 0.05em;
+}
+
+.upload-placeholder span {
+  margin-top: 7px;
+
+  color: var(--muted);
+
+  font-size: 13px;
+}
+
+.upload-placeholder small {
+  margin-top: 20px;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+}
+
+.uploaded-photo {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+}
+
+.uploaded-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+.photo-overlay {
+  position: absolute;
+
+  left: 15px;
+  bottom: 15px;
+
+  padding: 10px 14px;
+
+  background: var(--pink);
+  color: white;
+
+  border: 2px solid var(--green);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.processing {
+  margin-top: 12px;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+}
+
+/* ==================================
+   FORM
+================================== */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form label span {
+  color: var(--green);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+.form input {
+  width: 100%;
+
+  padding: 15px 14px;
+
+  background: var(--paper);
+
+  border: 2px solid var(--green);
+
+  outline: none;
+
+  color: var(--green);
+
+  transition: 0.2s;
+}
+
+.form input:focus {
+  border-color: var(--pink);
+
+  box-shadow:
+    4px 4px 0 var(--yellow);
+}
+
+.form input::placeholder {
+  color: #9a9989;
+}
+
+/* ==================================
+   GENERATE BUTTON
+================================== */
+
+.generate-button {
+  width: 100%;
+
+  padding: 17px;
+
+  background: var(--pink);
+  color: white;
+
+  border: 3px solid var(--green);
+
+  font-weight: 800;
+  letter-spacing: 0.06em;
+
+  box-shadow:
+    5px 5px 0 var(--green);
+
+  transition: 0.2s;
+}
+
+.generate-button:hover {
+  transform: translate(3px, 3px);
+
+  box-shadow:
+    2px 2px 0 var(--green);
+}
+
+.generate-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==================================
+   RESULT
+================================== */
+
+.result {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: auto;
+  padding: 65px 0;
+}
+
+.result-heading {
+  text-align: center;
+
+  color: var(--cream);
+}
+
+.result-heading > div {
+  display: inline-block;
+
+  padding: 7px 12px;
+
+  color: var(--yellow);
+
+  border: 1px solid var(--yellow);
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+}
+
+.result-heading h1 {
+  margin: 20px 0 40px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 65px;
+}
+
+.result-heading h1 span {
+  color: var(--pink);
+}
+
+/* ==================================
+   CARD STAGE
+================================== */
+
+.card-stage {
+  width: 100%;
+
+  padding: 55px 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #062419;
+
+  background-image:
+    radial-gradient(
+      rgba(245, 216, 74, 0.3) 1px,
+      transparent 1px
+    );
+
+  background-size: 18px 18px;
+
+  border: 3px solid var(--yellow);
+}
+
+/* ==================================
+   ID CARD
+================================== */
+
+.builder-card {
+  position: relative;
+
+  width: 440px;
+  height: 630px;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2),
+      transparent 30%
+    ),
+    var(--cream);
+
+  border: 8px solid var(--green);
+
+  border-radius: 27px;
+
+  color: var(--green);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 30px 70px rgba(0, 0, 0, 0.5);
+
+  transform: translateZ(0);
+}
+
+/* Inner yellow border */
+
+.builder-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 7px;
+
+  border: 2px solid var(--yellow);
+
+  border-radius: 18px;
+
+  pointer-events: none;
+}
+
+/* ==================================
+   CARD HEADER
+================================== */
+
+.id-header {
+  position: relative;
+  z-index: 5;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 3px 3px 13px;
+
+  border-bottom: 2px solid var(--green);
+}
+
+.id-brand {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+}
+
+.id-logo {
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--pink);
+  color: var(--yellow);
+
+  border: 2px solid var(--green);
+
+  border-radius: 7px;
+
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.id-brand > div:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.id-brand strong {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 17px;
+  letter-spacing: 0.05em;
+}
+
+.id-brand span {
+  color: #69715e;
+
+  font-family: "DM Mono", monospace;
+  font-size: 6px;
+  letter-spacing: 0.08em;
+}
+
+.id-event {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.id-event strong {
+  color: var(--pink);
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 27px;
+  line-height: 0.9;
+}
+
+.id-event span {
+  color: var(--green);
+
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+/* ==================================
+   TOP DECORATION
+================================== */
+
+.top-decoration {
+  position: relative;
+  z-index: 4;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 8px 8px 5px;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  font-weight: bold;
+
+  letter-spacing: 0.12em;
+}
+
+.top-decoration span:first-child,
+.top-decoration span:last-child {
+  color: var(--yellow);
+
+  font-size: 13px;
+}
+
+/* ==================================
+   PHOTO
+================================== */
+
+.id-photo-wrapper {
+  position: relative;
+  z-index: 3;
+
+  width: 270px;
+  height: 220px;
+
+  margin: 5px auto 13px;
+}
+
+.id-photo {
+  width: 100%;
+  height: 100%;
+
+  background: #ddd;
+
+  border: 5px solid var(--green);
+
+  border-radius: 13px;
+
+  overflow: hidden;
+
+  box-shadow:
+    6px 6px 0 var(--yellow);
+}
+
+.id-photo img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.photo-label {
+  position: absolute;
+
+  left: 10px;
+  bottom: 8px;
+
+  padding: 5px 9px;
+
+  background: var(--pink);
+  color: white;
+
+  border: 2px solid var(--green);
+
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  font-weight: bold;
+}
+
+/* ==================================
+   IDENTITY
+================================== */
+
+.identity {
+  position: relative;
+  z-index: 4;
+
+  text-align: center;
+}
+
+.identity h2 {
+  margin: 0;
+
+  color: var(--green);
+
+  font-size: 27px;
+  line-height: 1;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  letter-spacing: -0.03em;
+}
+
+.role-pill {
+  display: inline-block;
+
+  margin-top: 9px;
+
+  padding: 7px 15px;
+
+  background: var(--yellow);
+
+  border: 2px solid var(--green);
+
+  border-radius: 30px;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  font-weight: bold;
+}
+
+/* ==================================
+   BUILDER ID
+================================== */
+
+.id-number {
+  position: relative;
+  z-index: 4;
+
+  margin-top: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  color: var(--green);
+}
+
+.id-number span {
+  color: #727765;
+
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+}
+
+.id-number strong {
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+}
+
+/* ==================================
+   INFORMATION GRID
+================================== */
+
+.id-information {
+  position: relative;
+  z-index: 4;
+
+  margin-top: 13px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr
+    1fr
+    1fr;
+
+  border-top: 2px dashed var(--pink);
+  border-bottom: 2px dashed var(--pink);
+}
+
+.info-item {
+  min-height: 68px;
+
+  padding: 10px 8px;
+
+  text-align: center;
+
+  border-right: 1px dashed rgba(8, 61, 41, 0.35);
+}
+
+.info-item:last-child {
+  border-right: none;
+}
+
+.info-item span {
+  display: block;
+
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 6px;
+  font-weight: bold;
+
+  letter-spacing: 0.04em;
+}
+
+.info-item strong {
+  display: block;
+
+  margin-top: 7px;
+
+  color: var(--green);
+
+  font-size: 9px;
+  line-height: 1.25;
+
+  text-transform: uppercase;
+}
+
+.info-item strong.pink {
+  color: var(--pink);
+}
+
+/* ==================================
+   LOWER SECTION
+================================== */
+
+.id-lower {
+  position: relative;
+  z-index: 4;
+
+  margin-top: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.build-motto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.build-motto small {
+  color: var(--pink);
+
+  font-family: "DM Mono", monospace;
+  font-size: 6px;
+  font-weight: bold;
+}
+
+.build-motto strong {
+  color: var(--green);
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+
+.build-motto strong span {
+  color: var(--pink);
+}
+
+
+
+/* ==================================
+   CARD FOOTER
+================================== */
+
+.id-footer {
+  position: absolute;
+
+  z-index: 5;
+
+  left: 20px;
+  right: 20px;
+  bottom: 17px;
+
+  padding: 9px 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: var(--green);
+
+  color: var(--cream);
+
+  border-radius: 7px;
+
+  font-family: "DM Mono", monospace;
+  font-size: 6px;
+  font-weight: bold;
+}
+
+.id-footer strong {
+  color: var(--yellow);
+
+  font-size: 8px;
+}
+
+/* ==================================
+   ACTION BUTTONS
+================================== */
+
+.actions {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 30px;
+}
+
+.download-button,
+.x-button {
+  min-width: 190px;
+
+  padding: 15px 25px;
+
+  border: 3px solid var(--green);
+
+  font-weight: 800;
+
+  box-shadow:
+    5px 5px 0 var(--green);
+
+  transition: 0.2s;
+}
+
+.download-button {
+  background: var(--yellow);
+
+  color: var(--green);
+}
+
+.x-button {
+  background: var(--pink);
+
+  color: white;
+}
+
+.download-button:hover,
+.x-button:hover {
+  transform: translate(3px, 3px);
+
+  box-shadow:
+    2px 2px 0 var(--green);
+}
+
+.again-button {
+  display: block;
+
+  margin: 25px auto;
+
+  background: transparent;
+
+  border: none;
+
+  color: var(--cream);
+
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+}
+
+/* ==================================
+   SITE FOOTER
+================================== */
+
+.site-footer {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 70px auto 0;
+  padding: 20px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-top: 1px solid rgba(255, 247, 220, 0.15);
+
+  color: var(--yellow);
+
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+}
+
+/* ==================================
+   TABLET
+================================== */
+
+@media (max-width: 850px) {
+
+  .builder-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    padding-top: 60px;
+  }
+
+}
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width: 600px) {
+
+  .app {
+    padding: 0 14px;
+  }
+
+  .header-hashtag {
+    display: none;
+  }
+
+  .intro {
+    padding: 50px 0 40px;
+  }
+
+  .intro h1 {
+    font-size: 72px;
+  }
+
+  .input-panel {
+    padding: 22px;
+  }
+
+  .upload-area {
+    height: 360px;
+  }
+
+  .card-stage {
+    padding: 25px 5px;
+  }
+
+  .builder-card {
+    width: 100%;
+
+    height: auto;
+    aspect-ratio: 440 / 630;
+
+    padding: 16px;
+
+    border-width: 6px;
+  }
+
+  .id-photo-wrapper {
+    width: 62%;
+    height: auto;
+
+    aspect-ratio: 270 / 220;
+  }
+
+  .identity h2 {
+    font-size: 6vw;
+  }
+
+  .role-pill {
+    font-size: 5.5px;
+
+    padding: 6px 10px;
+  }
+
+  .info-item {
+    min-height: 60px;
+    padding: 8px 4px;
+  }
+
+  .info-item span {
+    font-size: 5px;
+  }
+
+  .info-item strong {
+    font-size: 7px;
+  }
+
+  .build-motto strong {
+    font-size: 12px;
+  }
+
+  .barcode {
+    height: 28px;
+  }
+
+  .id-footer {
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+
+    font-size: 5px;
+  }
+
+  .id-footer strong {
+    font-size: 6px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .download-button,
+  .x-button {
+    width: 100%;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    gap: 8px;
+
+    text-align: center;
+  }
+}
+
+/* ==================================
+   VERY SMALL MOBILE
+================================== */
+
+@media (max-width: 400px) {
+
+  .intro h1 {
+    font-size: 58px;
+  }
+
+  .builder-card {
+    padding: 12px;
+  }
+
+  .id-brand strong {
+    font-size: 13px;
+  }
+
+  .id-brand span {
+    font-size: 5px;
+  }
+
+  .id-event strong {
+    font-size: 22px;
+  }
+
+  .id-photo-wrapper {
+    width: 64%;
+  }
+
+  .identity h2 {
+    font-size: 20px;
+  }
+
+  .info-item {
+    min-height: 55px;
+  }
+
+  .info-item strong {
+    font-size: 6px;
+  }
+}
+/* ==================================
+   REAL QR CODE
+================================== */
+
+.qr-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qr-code {
+  width: 62px;
+  height: 62px;
+
+  display: block;
+
+  padding: 4px;
+
+  background: white;
+
+  border: 2px solid var(--green);
+
+  border-radius: 5px;
+
+  image-rendering: pixelated;
+}
+
+.qr-text {
+  max-width: 90px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.qr-text strong {
+  color: var(--green);
+
+  font-family: "DM Mono", monospace;
+
+  font-size: 6px;
+}
+
+.qr-text span {
+  color: #69715e;
+
+  font-family: "DM Mono", monospace;
+
+  font-size: 5px;
+
+  line-height: 1.3;
+}
+
+.scan-hint {
+  margin-top: 2px;
+
+  color: var(--pink) !important;
+}
